@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QA #2 — Діни мерекелер · Әміре Қашаубаев</title>
+<title>QA #2 — Діни мерекелер</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
@@ -18,33 +18,22 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth;scroll-padding-top:var(--header)}
   body{margin:0;background:var(--bg);color:var(--navy);
-    font:18px/1.6 "PT Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+    font:20px/1.6 "PT Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
   h1,h2,h3{font-family:"PT Serif",Georgia,serif;line-height:1.2;margin:0}
   p{margin:0 0 14px}
-  a{color:var(--sky)}
 
-  /* language switching */
   body.lang-kz .ru{display:none !important}
   body.lang-ru .kz{display:none !important}
 
-  /* header */
   header{position:sticky;top:0;z-index:20;height:var(--header);
-    display:flex;align-items:center;justify-content:space-between;gap:16px;
-    padding:0 24px;background:rgba(250,246,238,.92);backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--line)}
-  .brand{display:flex;align-items:center;gap:10px;font-family:"PT Serif",serif;font-weight:700;white-space:nowrap}
-  .brand svg{width:30px;height:30px;color:var(--gold)}
-  .tabs{display:flex;gap:6px;background:#efe6d3;padding:4px;border-radius:999px}
-  .tab{border:0;background:transparent;color:var(--navy);font:inherit;font-size:15px;font-weight:700;
-    padding:8px 16px;border-radius:999px;cursor:pointer;white-space:nowrap}
-  .tab[aria-selected="true"]{background:var(--navy);color:#fff}
+    display:flex;align-items:center;gap:12px;padding:0 24px;
+    background:rgba(250,246,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+    font-family:"PT Serif",serif;font-weight:700}
+  header svg{width:30px;height:30px;color:var(--gold)}
 
-  /* ornament band */
   .orn{height:20px;background-repeat:repeat-x;background-size:20px 20px;opacity:.9;
     background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><path d='M10 18 C10 9 3 6 3 11 C3 15 7 15 7 12 M10 18 C10 9 17 6 17 11 C17 15 13 15 13 12' fill='none' stroke='%23c8952e' stroke-width='1.6' stroke-linecap='round'/></svg>")}
 
-  /* slides */
-  .deck[hidden]{display:none}
   .slide{min-height:calc(100vh - var(--header));display:flex;align-items:center;
     padding:56px 24px 110px;border-bottom:1px solid var(--line);position:relative}
   .slide:nth-child(even){background:#f5efe2}
@@ -53,23 +42,21 @@
   .num{position:absolute;top:22px;right:28px;font:700 14px "PT Sans",sans-serif;color:var(--muted);letter-spacing:.08em}
   .kicker{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
     color:var(--gold);margin-bottom:12px}
-  h2{font-size:clamp(30px,4vw,46px);margin-bottom:22px}
-  .lead{font-size:20px;color:var(--navy-2)}
+  h2{font-size:clamp(30px,4vw,48px);margin-bottom:24px}
+  .lead{font-size:24px;color:var(--navy-2)}
   ul.dots{list-style:none;padding:0;margin:18px 0 0}
-  ul.dots li{position:relative;padding-left:28px;margin-bottom:10px}
-  ul.dots li::before{content:"";position:absolute;left:4px;top:10px;width:10px;height:10px;
+  ul.dots li{position:relative;padding-left:30px;margin-bottom:10px;font-size:22px}
+  ul.dots li::before{content:"";position:absolute;left:4px;top:12px;width:11px;height:11px;
     border-radius:50%;background:var(--gold)}
 
-  /* title slide */
   .title-slide{text-align:center}
-  .title-slide h1{font-size:clamp(38px,6vw,72px);margin:14px 0 18px}
-  .title-slide .sub{font-size:clamp(19px,2.2vw,24px);color:var(--muted);max-width:760px;margin:0 auto 28px}
+  .title-slide h1{font-size:clamp(40px,6vw,76px);margin:14px 0 18px}
+  .title-slide .sub{font-size:clamp(20px,2.4vw,26px);color:var(--muted);margin:0 auto 28px}
   .by{display:inline-block;padding:10px 20px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:700}
   .icon-row{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:34px 0 8px}
-  .icon-row svg{width:54px;height:54px}
+  .icon-row svg{width:56px;height:56px}
   .c-gold{color:var(--gold)} .c-sky{color:var(--sky)} .c-navy{color:var(--navy)}
 
-  /* illustration disc */
   .disc{aspect-ratio:1;max-width:400px;width:100%;margin:0 auto;border-radius:50%;
     background:radial-gradient(circle at 35% 30%,#fff 0,var(--gold-soft) 70%);
     display:grid;place-items:center;border:2px solid var(--line);position:relative}
@@ -77,75 +64,38 @@
   .disc .mini{position:absolute;width:64px;height:64px;padding:12px;border-radius:50%;background:#fff;border:1px solid var(--line)}
   .disc .m1{top:4%;left:12%} .disc .m2{top:4%;right:12%} .disc .m3{bottom:6%;left:8%} .disc .m4{bottom:6%;right:8%}
 
-  /* cards */
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:8px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;
-    box-shadow:0 1px 0 rgba(27,42,74,.04)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
   .card svg{display:block;width:46px;height:46px;margin-bottom:10px}
-  .card h3{font-size:22px;margin-bottom:4px}
+  .card h3{font-size:24px;margin-bottom:6px}
   .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--sky);background:var(--sky-soft);
     padding:2px 10px;border-radius:999px;margin-bottom:10px}
-  .card p{font-size:17px;margin:0}
-  .note{margin-top:22px;padding:14px 18px;border-left:4px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;font-size:17px}
+  .card p{font-size:19px;margin:0}
+  .note{margin-top:22px;padding:14px 18px;border-left:4px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;font-size:19px}
 
-  /* facts & timeline */
-  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
-  .fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-  .fact b{display:block;font-family:"PT Serif",serif;font-size:24px;color:var(--gold)}
-  .fact span{font-size:15px;color:var(--muted)}
-  .timeline{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--gold-soft)}
-  .timeline li{position:relative;margin-bottom:18px}
-  .timeline li::before{content:"";position:absolute;left:-31px;top:6px;width:15px;height:15px;border-radius:50%;
-    background:#fff;border:3px solid var(--gold)}
-  .timeline b{font-family:"PT Serif",serif;font-size:20px;color:var(--navy);margin-right:8px}
-
-  /* songs */
-  .songs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-  .song{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;
-    display:flex;align-items:center;gap:8px}
-  .song svg{width:18px;height:18px;color:var(--gold)}
-
-  /* photo slot */
-  .photo{margin:0 auto;max-width:360px;width:100%}
-  .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;border:6px solid #fff;
-    box-shadow:0 10px 30px rgba(27,42,74,.15);display:block}
-  .photo .ph{display:none;aspect-ratio:4/5;border-radius:18px;border:6px solid #fff;
-    background:radial-gradient(circle at 40% 30%,#fff 0,var(--gold-soft) 75%);
-    box-shadow:0 10px 30px rgba(27,42,74,.12);align-items:center;justify-content:center;flex-direction:column;gap:12px}
-  .photo .ph svg{width:62%;height:auto;max-height:55%;color:var(--navy)}
-  .photo.noimg img{display:none}
-  .photo.noimg .ph{display:flex}
-  .photo figcaption{text-align:center;font-size:15px;color:var(--muted);margin-top:10px}
-
-  .thanks{font-family:"PT Serif",serif;font-size:clamp(26px,3vw,34px);color:var(--gold);margin-top:26px}
+  .thanks{font-family:"PT Serif",serif;font-size:clamp(26px,3vw,36px);color:var(--gold);margin-top:26px}
   .sources{margin-top:26px;font-size:14px;color:var(--muted)}
   .sources a{color:var(--muted)}
 
   footer{text-align:center;padding:26px 20px 120px;color:var(--muted);font-size:15px}
   footer strong{color:var(--navy)}
 
-  /* language button at the bottom */
   .lang-btn{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:30;
-    display:flex;align-items:center;gap:10px;border:0;cursor:pointer;
+    display:flex;align-items:center;gap:10px;border:0;cursor:pointer;white-space:nowrap;
     background:var(--navy);color:#fff;font:700 16px "PT Sans",sans-serif;
-    padding:13px 22px;border-radius:999px;box-shadow:0 8px 24px rgba(27,42,74,.3);white-space:nowrap}
+    padding:13px 22px;border-radius:999px;box-shadow:0 8px 24px rgba(27,42,74,.3)}
   .lang-btn:hover{background:var(--navy-2)}
   .lang-btn .code{background:var(--gold);color:var(--navy);border-radius:999px;padding:2px 9px;font-size:13px}
 
   @media (max-width:860px){
     .split{grid-template-columns:1fr;gap:32px}
-    .facts{grid-template-columns:1fr 1fr}
-    header{padding:0 12px}
-    .brand .bt{display:none}
-    .tab{padding:8px 12px;font-size:14px}
-    .disc{max-width:300px}
-    body{font-size:17px}
+    .disc{max-width:280px}
+    body{font-size:18px}
   }
 </style>
 </head>
 <body class="lang-kz">
 
-<!-- icon sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-crescent" viewBox="0 0 64 64">
@@ -184,37 +134,6 @@
       <path fill="currentColor" opacity=".75" d="M33 46 C43 45 52 37 55 26 C44 27 36 35 33 46 Z"/>
       <path d="M12 52 C20 49 26 49 32 52 C38 55 44 55 52 52" fill="none" stroke="#c8952e" stroke-width="2.6" stroke-linecap="round"/>
     </symbol>
-    <symbol id="i-dombra" viewBox="0 0 64 64">
-      <rect x="30" y="4" width="4" height="30" rx="1.5" fill="currentColor"/>
-      <rect x="28" y="3" width="8" height="7" rx="2" fill="currentColor"/>
-      <path fill="currentColor" d="M32 28 C44 28 47 42 45 50 C43 58 21 58 19 50 C17 42 20 28 32 28 Z"/>
-      <circle cx="32" cy="42" r="3.4" fill="#c8952e"/>
-      <path d="M31 8 V52 M33 8 V52" stroke="#fff" stroke-width=".9"/>
-    </symbol>
-    <symbol id="i-eiffel" viewBox="0 0 64 64">
-      <path fill="currentColor" d="M31 4 H33 L34.5 14 L36.5 26 H40 V29 H37.5 L41 41 H44 V44 H42 L47 58 H39 C38 52 35.5 48 32 48 C28.5 48 26 52 25 58 H17 L22 44 H20 V41 H23 L26.5 29 H24 V26 H27.5 L29.5 14 Z"/>
-    </symbol>
-    <symbol id="i-curtain" viewBox="0 0 64 64">
-      <path fill="#c8952e" d="M6 8 H58 V15 H6 Z"/>
-      <path fill="currentColor" d="M6 15 H29 C27 31 22 45 13 57 H6 Z"/>
-      <path fill="currentColor" d="M58 15 H35 C37 31 42 45 51 57 H58 Z"/>
-    </symbol>
-    <symbol id="i-record" viewBox="0 0 64 64">
-      <circle cx="32" cy="32" r="25" fill="currentColor"/>
-      <circle cx="32" cy="32" r="19" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2"/>
-      <circle cx="32" cy="32" r="14" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2"/>
-      <circle cx="32" cy="32" r="8" fill="#c8952e"/>
-      <circle cx="32" cy="32" r="2" fill="#fff"/>
-    </symbol>
-    <symbol id="i-medal" viewBox="0 0 64 64">
-      <path fill="currentColor" d="M20 4 H30 L36 24 H28 Z M44 4 H34 L28 24 H36 Z"/>
-      <circle cx="32" cy="40" r="17" fill="#c8952e"/>
-      <circle cx="32" cy="40" r="12" fill="none" stroke="#fff" stroke-width="2"/>
-      <polygon fill="#fff" points="32,32 34.1,37.1 39.6,37.5 35.4,41 36.7,46.4 32,43.5 27.3,46.4 28.6,41 24.4,37.5 29.9,37.1"/>
-    </symbol>
-    <symbol id="i-note" viewBox="0 0 64 64">
-      <path fill="currentColor" d="M24 10 L52 4 V44 A8 7 0 1 1 46 37.3 V16 L30 19.5 V50 A8 7 0 1 1 24 43.3 Z"/>
-    </symbol>
     <symbol id="i-orn" viewBox="0 0 64 64">
       <path d="M32 56 C32 30 12 20 12 36 C12 48 24 48 24 38 M32 56 C32 30 52 20 52 36 C52 48 40 48 40 38" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
       <path d="M32 26 L38 16 L32 6 L26 16 Z" fill="currentColor"/>
@@ -223,23 +142,11 @@
 </svg>
 
 <header>
-  <div class="brand">
-    <svg><use href="#i-orn"/></svg>
-    <span class="bt">QA #2</span>
-  </div>
-  <nav class="tabs" role="tablist">
-    <button class="tab" role="tab" data-deck="mereke" aria-selected="true">
-      <span class="kz">Діни мерекелер</span><span class="ru">Религиозные праздники</span>
-    </button>
-    <button class="tab" role="tab" data-deck="amire" aria-selected="false">
-      <span class="kz">Әміре Қашаубаев</span><span class="ru">Амре Кашаубаев</span>
-    </button>
-  </nav>
+  <svg><use href="#i-orn"/></svg>
+  <span>QA #2 · <span class="kz">Діни мерекелер</span><span class="ru">Религиозные праздники</span></span>
 </header>
 
 <main>
-<!-- ============ DECK 1: RELIGIOUS HOLIDAYS ============ -->
-<div class="deck" id="mereke">
 
   <!-- 1 -->
   <section class="slide title-slide">
@@ -247,10 +154,7 @@
     <div class="inner">
       <div class="orn" style="max-width:240px;margin:0 auto"></div>
       <h1><span class="kz">Діни мерекелер</span><span class="ru">Религиозные праздники</span></h1>
-      <p class="sub">
-        <span class="kz">Қазақстандағы және әлемге танымал діни мерекелер</span>
-        <span class="ru">Религиозные праздники Казахстана и мира</span>
-      </p>
+      <p class="sub"><span class="kz">Қазақстанда және әлемде</span><span class="ru">В Казахстане и в мире</span></p>
       <div class="icon-row">
         <svg class="c-gold"><use href="#i-crescent"/></svg>
         <svg class="c-sky"><use href="#i-tree"/></svg>
@@ -269,12 +173,12 @@
       <div>
         <span class="kicker"><span class="kz">Кіріспе</span><span class="ru">Введение</span></span>
         <h2><span class="kz">Діни мереке дегеніміз не?</span><span class="ru">Что такое религиозный праздник?</span></h2>
-        <p class="lead kz">Діни мереке — белгілі бір діннің тарихы мен сеніміне байланысты маңызды оқиғаларға арналған мейрам. Мұндай күндері адамдар бірге жиналып, құлшылық етеді, бір-бірін құттықтайды, мұқтаж жандарға көмектеседі.</p>
-        <p class="lead ru">Религиозный праздник — это торжество, посвящённое важным событиям в истории и вере определённой религии. В такие дни люди собираются вместе, молятся, поздравляют друг друга и помогают нуждающимся.</p>
+        <p class="lead kz">Діннің маңызды оқиғаларына арналған мейрам.</p>
+        <p class="lead ru">Праздник в честь важных событий религии.</p>
         <ul class="dots">
-          <li><span class="kz">Мерекелердің күні діни күнтізбе бойынша анықталады.</span><span class="ru">Даты праздников определяются по религиозному календарю.</span></li>
-          <li><span class="kz">Әр діннің өз мерекелері бар.</span><span class="ru">У каждой религии есть свои праздники.</span></li>
-          <li><span class="kz">Діни мерекелер — халықтың рухани мәдениетінің бір бөлігі.</span><span class="ru">Религиозные праздники — часть духовной культуры народа.</span></li>
+          <li><span class="kz">Адамдар бірге жиналады</span><span class="ru">Люди собираются вместе</span></li>
+          <li><span class="kz">Бір-бірін құттықтайды</span><span class="ru">Поздравляют друг друга</span></li>
+          <li><span class="kz">Мұқтаждарға көмектеседі</span><span class="ru">Помогают нуждающимся</span></li>
         </ul>
       </div>
       <div class="disc">
@@ -291,35 +195,31 @@
   <section class="slide">
     <span class="num">3 / 7</span>
     <div class="inner">
-      <span class="kicker"><span class="kz">Мерекелердің түрлері · Қазақстан</span><span class="ru">Виды праздников · Казахстан</span></span>
+      <span class="kicker"><span class="kz">Қазақстан</span><span class="ru">Казахстан</span></span>
       <h2><span class="kz">Қазақстандағы діни мерекелер</span><span class="ru">Религиозные праздники в Казахстане</span></h2>
-      <p class="lead kz">Қазақстан — көптеген ұлт пен дін өкілдері тату өмір сүретін ел. Елімізде ең көп тойланатын діни мерекелер:</p>
-      <p class="lead ru">Казахстан — страна, где в согласии живут представители многих народов и религий. Чаще всего у нас отмечают такие религиозные праздники:</p>
       <div class="cards">
         <div class="card">
           <svg class="c-gold"><use href="#i-crescent"/></svg>
-          <span class="tag"><span class="kz">Ислам</span><span class="ru">Ислам</span></span>
-          <h3><span class="kz">Ораза айт</span><span class="ru">Ораза айт (Ураза-байрам)</span></h3>
-          <p class="kz">Рамазан айындағы бір айлық ораза аяқталғанда тойланады.</p>
-          <p class="ru">Отмечается по окончании месячного поста в месяц Рамадан.</p>
+          <span class="tag">Ислам</span>
+          <h3><span class="kz">Ораза айт</span><span class="ru">Ораза айт</span></h3>
+          <p class="kz">Рамазан айындағы ораза аяқталғанда.</p>
+          <p class="ru">В конце поста в месяц Рамадан.</p>
         </div>
         <div class="card">
           <svg class="c-gold"><use href="#i-crescent"/></svg>
-          <span class="tag"><span class="kz">Ислам</span><span class="ru">Ислам</span></span>
+          <span class="tag">Ислам</span>
           <h3><span class="kz">Құрбан айт</span><span class="ru">Курбан айт</span></h3>
-          <p class="kz">Мұсылмандардың ең ұлы мерекелерінің бірі. Бірінші күні — ресми демалыс.</p>
-          <p class="ru">Один из главных праздников мусульман. Первый день — официальный выходной.</p>
+          <p class="kz">Бірінші күні — ресми демалыс.</p>
+          <p class="ru">Первый день — выходной.</p>
         </div>
         <div class="card">
           <svg class="c-sky"><use href="#i-tree"/></svg>
           <span class="tag"><span class="kz">Христиандық</span><span class="ru">Христианство</span></span>
           <h3><span class="kz">Рождество (7 қаңтар)</span><span class="ru">Рождество (7 января)</span></h3>
-          <p class="kz">Православиелік христиандар Иса Мәсіхтің туған күнін тойлайды. Бұл күн — ресми демалыс.</p>
-          <p class="ru">Православные христиане празднуют рождение Иисуса Христа. Этот день — официальный выходной.</p>
+          <p class="kz">Православиелік христиандар тойлайды. Ресми демалыс.</p>
+          <p class="ru">Празднуют православные христиане. Выходной день.</p>
         </div>
       </div>
-      <p class="note kz">Қазақстанда Құрбан айттың бірінші күні мен 7 қаңтар — православиелік Рождество ресми демалыс күндері болып табылады.</p>
-      <p class="note ru">В Казахстане первый день Курбан айта и 7 января — православное Рождество являются официальными выходными днями.</p>
     </div>
   </section>
 
@@ -327,47 +227,45 @@
   <section class="slide">
     <span class="num">4 / 7</span>
     <div class="inner">
-      <span class="kicker"><span class="kz">Мерекелердің түрлері · Әлем</span><span class="ru">Виды праздников · Мир</span></span>
-      <h2><span class="kz">Әлемге танымал діни мерекелер</span><span class="ru">Известные во всём мире религиозные праздники</span></h2>
+      <span class="kicker"><span class="kz">Әлем</span><span class="ru">Мир</span></span>
+      <h2><span class="kz">Әлемге танымал діни мерекелер</span><span class="ru">Известные религиозные праздники мира</span></h2>
       <div class="cards">
         <div class="card">
           <svg class="c-sky"><use href="#i-tree"/></svg>
           <span class="tag"><span class="kz">Христиандық</span><span class="ru">Христианство</span></span>
           <h3>Рождество</h3>
-          <p class="kz">Иса Мәсіхтің туған күні. Көп елде 25 желтоқсанда, ал православие шіркеулерінің бір бөлігі 7 қаңтарда тойлайды.</p>
-          <p class="ru">День рождения Иисуса Христа. Во многих странах его отмечают 25 декабря, а часть православных церквей — 7 января.</p>
+          <p class="kz">Иса Мәсіхтің туған күні.</p>
+          <p class="ru">День рождения Иисуса Христа.</p>
         </div>
         <div class="card">
           <svg class="c-gold"><use href="#i-egg"/></svg>
           <span class="tag"><span class="kz">Христиандық</span><span class="ru">Христианство</span></span>
           <h3>Пасха</h3>
-          <p class="kz">Иса Мәсіхтің қайта тірілуіне арналған мереке. Көктемде тойланады.</p>
-          <p class="ru">Праздник воскресения Иисуса Христа. Отмечается весной.</p>
+          <p class="kz">Иса Мәсіхтің қайта тірілуі.</p>
+          <p class="ru">Воскресение Иисуса Христа.</p>
         </div>
         <div class="card">
           <svg class="c-navy"><use href="#i-menorah"/></svg>
-          <span class="tag"><span class="kz">Иудаизм</span><span class="ru">Иудаизм</span></span>
+          <span class="tag">Иудаизм</span>
           <h3>Ханука</h3>
-          <p class="kz">Шамдар мерекесі. Сегіз күн бойы тойланады, әр кеш сайын шамдалда тағы бір шам жағылады.</p>
-          <p class="ru">Праздник свечей. Длится восемь дней, каждый вечер на ханукии зажигают ещё одну свечу.</p>
+          <p class="kz">Сегіз күндік шамдар мерекесі.</p>
+          <p class="ru">Восьмидневный праздник свечей.</p>
         </div>
         <div class="card">
           <svg class="c-sky"><use href="#i-diya"/></svg>
-          <span class="tag"><span class="kz">Индуизм</span><span class="ru">Индуизм</span></span>
+          <span class="tag">Индуизм</span>
           <h3>Дивали</h3>
-          <p class="kz">Оттар мерекесі. Жарықтың қараңғылықты, жақсылықтың жамандықты жеңуін білдіреді. Күзде тойланады.</p>
-          <p class="ru">Праздник огней. Символизирует победу света над тьмой и добра над злом. Отмечается осенью.</p>
+          <p class="kz">Оттар мерекесі: жарық қараңғылықты жеңеді.</p>
+          <p class="ru">Праздник огней: свет побеждает тьму.</p>
         </div>
         <div class="card">
           <svg class="c-gold"><use href="#i-lotus"/></svg>
-          <span class="tag"><span class="kz">Буддизм</span><span class="ru">Буддизм</span></span>
+          <span class="tag">Буддизм</span>
           <h3>Весак</h3>
-          <p class="kz">Будданың дүниеге келуін, ақиқатқа жетуін және өмірден өтуін еске алады. Көбіне мамыр айында тойланады.</p>
-          <p class="ru">Вспоминают рождение, просветление и уход Будды. Чаще всего отмечается в мае.</p>
+          <p class="kz">Будданың туған күні мен ақиқатқа жетуі.</p>
+          <p class="ru">Рождение и просветление Будды.</p>
         </div>
       </div>
-      <p class="note kz">Ораза айт пен Құрбан айтты бүкіл әлемдегі мұсылмандар тойлайды.</p>
-      <p class="note ru">Ораза айт и Курбан айт отмечают мусульмане всего мира.</p>
     </div>
   </section>
 
@@ -376,29 +274,29 @@
     <span class="num">5 / 7</span>
     <div class="inner">
       <span class="kicker"><span class="kz">Тарихы</span><span class="ru">История</span></span>
-      <h2><span class="kz">Мерекелердің шығу тарихы мен мәні</span><span class="ru">Происхождение и значение праздников</span></h2>
+      <h2><span class="kz">Мерекелердің тарихы мен мәні</span><span class="ru">История и смысл праздников</span></h2>
       <div class="cards">
         <div class="card">
           <svg class="c-gold"><use href="#i-crescent"/></svg>
           <h3><span class="kz">Ораза айт</span><span class="ru">Ораза айт</span></h3>
-          <p class="kz">Ислам дінінде Рамазан — қасиетті ай. Мұсылмандар бұл айда таң атқаннан күн батқанға дейін ораза ұстайды. Ораза аяқталғанда айт келеді. Мәні — сабырлық, шүкірлік және мейірімділік.</p>
-          <p class="ru">В исламе Рамадан — священный месяц. В это время мусульмане постятся от рассвета до заката. Когда пост заканчивается, наступает праздник. Его смысл — терпение, благодарность и милосердие.</p>
+          <p class="kz">Бір айлық ораза аяқталады. Мәні: сабыр мен мейірім.</p>
+          <p class="ru">Завершает месячный пост. Смысл: терпение и милосердие.</p>
         </div>
         <div class="card">
           <svg class="c-gold"><use href="#i-crescent"/></svg>
           <h3><span class="kz">Құрбан айт</span><span class="ru">Курбан айт</span></h3>
-          <p class="kz">Ибраһим пайғамбардың Аллаға деген берік сенімін еске алады. Діни аңыз бойынша, Алла оның ұлының орнына құрбандыққа қошқар жіберген. Мәні — сенім, адалдық және бөлісу.</p>
-          <p class="ru">Вспоминают твёрдую веру пророка Ибрахима в Бога. По религиозному преданию, Бог послал для жертвы барана вместо его сына. Смысл праздника — вера, верность и умение делиться.</p>
+          <p class="kz">Ибраһим пайғамбардың сенімін еске алады. Мәні: сенім мен бөлісу.</p>
+          <p class="ru">Память о вере пророка Ибрахима. Смысл: вера и щедрость.</p>
         </div>
         <div class="card">
           <svg class="c-sky"><use href="#i-tree"/></svg>
           <h3>Рождество</h3>
-          <p class="kz">Христиандар Иса Мәсіхтің дүниеге келуін тойлайды. Оны 25 желтоқсанда тойлау дәстүрі IV ғасырда Римде қалыптасқан. Мәні — үміт, сүйіспеншілік және отбасы.</p>
-          <p class="ru">Христиане празднуют рождение Иисуса Христа. Традиция отмечать его 25 декабря сложилась в Риме в IV веке. Смысл праздника — надежда, любовь и семья.</p>
+          <p class="kz">IV ғасырдан бері тойланады. Мәні: үміт пен отбасы.</p>
+          <p class="ru">Отмечается с IV века. Смысл: надежда и семья.</p>
         </div>
       </div>
-      <p class="note kz">Мұсылман мерекелері ай күнтізбесімен есептеледі, сондықтан олар жыл сайын шамамен 11 күн ерте келеді. Мысалы, 2026 жылы Ораза айт 20 наурызда, Құрбан айт 27 мамырда болды.</p>
-      <p class="note ru">Мусульманские праздники считают по лунному календарю, поэтому каждый год они наступают примерно на 11 дней раньше. Например, в 2026 году Ораза айт был 20 марта, а Курбан айт — 27 мая.</p>
+      <p class="note kz">Мұсылман мерекелері ай күнтізбесімен есептеледі.</p>
+      <p class="note ru">Мусульманские праздники считают по лунному календарю.</p>
     </div>
   </section>
 
@@ -411,22 +309,22 @@
       <div class="cards">
         <div class="card">
           <h3><span class="kz">Ораза айт</span><span class="ru">Ораза айт</span></h3>
-          <p class="kz">Мешітте айт намазы оқылады, пітір садақа беріледі. Адамдар бір-бірінің үйіне барып, «Айтыңыз қабыл болсын!» деп құттықтайды. Дастарқанға бауырсақ, ет, тәтті тағамдар қойылады.</p>
-          <p class="ru">В мечети совершают праздничную молитву, раздают пожертвование «питыр садака». Люди ходят друг к другу в гости и поздравляют: «Айтыңыз қабыл болсын!» («Пусть ваш праздник будет принят!»). На стол ставят баурсаки, мясо и сладости.</p>
+          <p class="kz">Айт намазы, пітір садақа, қонаққа бару.</p>
+          <p class="ru">Праздничная молитва, садака, хождение в гости.</p>
         </div>
         <div class="card">
           <h3><span class="kz">Құрбан айт</span><span class="ru">Курбан айт</span></h3>
-          <p class="kz">Құрбандыққа мал шалынады. Еті үш бөлікке бөлінеді: отбасына, туыс пен көршілерге және мұқтаж жандарға. Үлкендердің үйіне барып, сәлем береді.</p>
-          <p class="ru">Приносят в жертву животное. Мясо делят на три части: для семьи, для родственников и соседей и для нуждающихся. Навещают старших и поздравляют их.</p>
+          <p class="kz">Құрбандық шалып, етін бөлісу.</p>
+          <p class="ru">Жертвоприношение и раздача мяса.</p>
         </div>
         <div class="card">
           <h3>Рождество</h3>
-          <p class="kz">Шіркеуде мерекелік құлшылық өтеді. Отбасы мерекелік дастарқанға жиналып, бір-біріне сыйлық береді.</p>
-          <p class="ru">В церкви проходит праздничное богослужение. Семья собирается за праздничным столом, все дарят друг другу подарки.</p>
+          <p class="kz">Шіркеуде құлшылық, отбасылық дастарқан.</p>
+          <p class="ru">Служба в церкви, семейный стол.</p>
         </div>
       </div>
-      <p class="note kz">Пасхада жұмыртқа бояп, кулич пісіреді. Ханукада шам жағады. Дивалиде үйлерді шамдармен безендіреді.</p>
-      <p class="note ru">На Пасху красят яйца и пекут куличи. На Хануку зажигают свечи. На Дивали украшают дома светильниками.</p>
+      <p class="note kz">Пасхада жұмыртқа бояйды, Ханука мен Дивалиде шам жағады.</p>
+      <p class="note ru">На Пасху красят яйца, на Хануку и Дивали зажигают огни.</p>
     </div>
   </section>
 
@@ -436,13 +334,13 @@
     <div class="inner split">
       <div>
         <span class="kicker"><span class="kz">Қорытынды</span><span class="ru">Вывод</span></span>
-        <h2><span class="kz">Діни мерекелердің адамдар үшін маңызы</span><span class="ru">Значение религиозных праздников для людей</span></h2>
-        <p class="lead kz">Діни мерекелер адамдарды біріктіреді, мейірімділікке, кешірімділікке және бір-біріне көмектесуге үйретеді. Қазақстанда әр түрлі дін өкілдері бір-бірінің мерекесін құрметтейді. Бұл — еліміздегі бейбітшілік пен татулықтың белгісі. Біз басқа діндер мен дәстүрлерді құрметтеуіміз керек.</p>
-        <p class="lead ru">Религиозные праздники объединяют людей, учат доброте, прощению и взаимопомощи. В Казахстане представители разных религий уважают праздники друг друга. Это знак мира и согласия в нашей стране. Мы должны уважать другие религии и традиции.</p>
+        <h2><span class="kz">Мерекелердің маңызы</span><span class="ru">Значение праздников</span></h2>
+        <p class="lead kz">Діни мерекелер адамдарды біріктіреді және мейірімділікке үйретеді. Басқа діндерді құрметтейік!</p>
+        <p class="lead ru">Религиозные праздники объединяют людей и учат доброте. Будем уважать другие религии!</p>
         <p class="thanks"><span class="kz">Назарларыңызға рахмет!</span><span class="ru">Спасибо за внимание!</span></p>
         <p class="sources"><span class="kz">Дереккөздер:</span><span class="ru">Источники:</span>
           <a href="https://egov.kz/cms/ru/articles/holidays-calend" target="_blank" rel="noopener">egov.kz</a>,
-          <a href="https://digitalbusiness.kz/2025-11-11/kogda-post-adr-tn-i-vihodnie-na-kurban-ayt-opublikovan-kalendar-na-2026-god/amp/" target="_blank" rel="noopener">ҚМДБ күнтізбесі (digitalbusiness.kz)</a>
+          <a href="https://digitalbusiness.kz/2025-11-11/kogda-post-adr-tn-i-vihodnie-na-kurban-ayt-opublikovan-kalendar-na-2026-god/amp/" target="_blank" rel="noopener">ҚМДБ күнтізбесі</a>
         </p>
       </div>
       <div class="disc">
@@ -450,202 +348,7 @@
       </div>
     </div>
   </section>
-</div>
 
-<!-- ============ DECK 2: AMRE KASHAUBAYEV ============ -->
-<div class="deck" id="amire" hidden>
-
-  <!-- 1 -->
-  <section class="slide">
-    <span class="num">1 / 9</span>
-    <div class="inner split">
-      <div>
-        <div class="orn" style="max-width:200px"></div>
-        <h1 style="font-size:clamp(32px,4vw,50px);margin:14px 0 18px">
-          <span class="kz">Әміре Қашаубаевтың өмірі мен шығармашылығы</span>
-          <span class="ru">Жизнь и творчество Амре Кашаубаева</span>
-        </h1>
-        <p class="lead"><span class="kz">Парижді тәнті еткен қазақ әншісі (1888–1934)</span><span class="ru">Казахский певец, покоривший Париж (1888–1934)</span></p>
-        <p style="margin-top:24px"><span class="by"><span class="kz">Дайындаған: Имран Усманов</span><span class="ru">Подготовил: Имран Усманов</span></span></p>
-      </div>
-      <figure class="photo">
-        <img src="amre.jpg" alt="Әміре Қашаубаев" onerror="this.parentElement.classList.add('noimg')">
-        <div class="ph"><svg><use href="#i-dombra"/></svg></div>
-        <figcaption><span class="kz">Әміре Қашаубаев</span><span class="ru">Амре Кашаубаев</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- 2 -->
-  <section class="slide">
-    <span class="num">2 / 9</span>
-    <div class="inner split">
-      <div>
-        <span class="kicker"><span class="kz">Өмірбаяны</span><span class="ru">Биография</span></span>
-        <h2><span class="kz">Туған жері мен балалық шағы</span><span class="ru">Место рождения и детство</span></h2>
-        <p class="lead kz">Әміре Қашаубаев 1888 жылы Семей өңіріндегі Абыралы ауданының Қайнар ауылында дүниеге келген. Әкесі Қашаубай мен анасы Тойған әнді жақсы көретін адамдар еді. Отбасы кедей болды. Әміре музыкалық білім алмаған, әнді жастайынан тыңдап үйренген. Ерте есейіп, отбасын асырау үшін арбакеш, қақпашы болып жұмыс істеді.</p>
-        <p class="lead ru">Амре Кашаубаев родился в 1888 году в ауле Кайнар Абралинского района Семипалатинского края. Его отец Кашаубай и мать Тойган любили песню. Семья была бедной. Амре не получил музыкального образования: петь он учился с детства, на слух. Рано повзрослев, он, чтобы прокормить семью, работал извозчиком и привратником.</p>
-      </div>
-      <ol class="timeline">
-        <li><b>1888</b><span class="kz">Қайнар ауылында дүниеге келді</span><span class="ru">Родился в ауле Кайнар</span></li>
-        <li><b>1924</b><span class="kz">Семейдегі өнерпаздар байқауының бас жүлдесі</span><span class="ru">Главный приз конкурса исполнителей в Семее</span></li>
-        <li><b>1925</b><span class="kz">Қызылорда театры, Париж</span><span class="ru">Театр в Кызылорде, Париж</span></li>
-        <li><b>1927</b><span class="kz">Мәскеу, Франкфурт-на-Майн</span><span class="ru">Москва, Франкфурт-на-Майне</span></li>
-        <li><b>1934</b><span class="kz">Өмірден өтті</span><span class="ru">Ушёл из жизни</span></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- 3 -->
-  <section class="slide">
-    <span class="num">3 / 9</span>
-    <div class="inner split">
-      <div>
-        <span class="kicker"><span class="kz">Өмір жолы</span><span class="ru">Жизненный путь</span></span>
-        <h2><span class="kz">Өнер жолының басы</span><span class="ru">Начало пути в искусстве</span></h2>
-        <p class="lead kz">Әміре алғаш рет Қоянды жәрмеңкесінде көп адамның алдында ән салды. Ол атақты әншілер Ғаббас Айтбаев пен Қали Байжановты тыңдап, композитор Жаяу Мұсамен танысты. Осыдан кейін өнерін жетілдіріп, Семейге кәсіби әнші болып оралды.</p>
-        <p class="lead ru">Впервые Амре выступил перед большой публикой на Кояндинской ярмарке. Он слушал знаменитых певцов Габбаса Айтбаева и Кали Байжанова, познакомился с композитором Жаяу Мусой. После этого он совершенствовал своё мастерство и вернулся в Семей профессиональным певцом.</p>
-        <p class="note kz">1924 жылы Семейде өткен өнерпаздар байқауында Әміре Қали Байжановпен бірге бас жүлдені жеңіп алды.</p>
-        <p class="note ru">В 1924 году на конкурсе исполнителей в Семее Амре вместе с Кали Байжановым получил главный приз.</p>
-      </div>
-      <div class="disc">
-        <svg class="big c-navy"><use href="#i-dombra"/></svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4 -->
-  <section class="slide">
-    <span class="num">4 / 9</span>
-    <div class="inner split">
-      <div>
-        <span class="kicker"><span class="kz">Шығармашылығы</span><span class="ru">Творчество</span></span>
-        <h2><span class="kz">Театрдағы еңбегі</span><span class="ru">Работа в театре</span></h2>
-        <p class="lead kz">1925 жылы Әміре Қызылордада ашылған алғашқы қазақ драма театрының труппасына қабылданды. Ол — ұлттық театрдың алғашқы актерлерінің бірі.</p>
-        <p class="lead ru">В 1925 году Амре был принят в труппу первого казахского драматического театра, открывшегося в Кызылорде. Он — один из первых актёров национального театра.</p>
-        <ul class="dots">
-          <li><span class="kz">1926 жылы М. Әуезовтің «Еңлік–Кебек» трагедиясында Жапалдың рөлін ойнады.</span><span class="ru">В 1926 году сыграл роль Жапала в трагедии М. Ауэзова «Енлик–Кебек».</span></li>
-          <li><span class="kz">«Айман–Шолпан» пьесасында Жарастың рөлін ойнады.</span><span class="ru">Сыграл роль Жараса в пьесе «Айман–Шолпан».</span></li>
-          <li><span class="kz">Өмірінің соңына дейін театрда әнші-актер болып қызмет етті.</span><span class="ru">До конца жизни служил в театре певцом и актёром.</span></li>
-        </ul>
-      </div>
-      <div class="disc">
-        <svg class="big c-navy"><use href="#i-curtain"/></svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5 -->
-  <section class="slide">
-    <span class="num">5 / 9</span>
-    <div class="inner split">
-      <div>
-        <span class="kicker"><span class="kz">Жетістіктері</span><span class="ru">Достижения</span></span>
-        <h2><span class="kz">Париж, 1925 жыл</span><span class="ru">Париж, 1925 год</span></h2>
-        <p class="lead kz">1925 жылы Халық ағарту комиссары А. Луначарскийдің шақыруымен Әміре Парижге барды. Ол Халықаралық сәндік өнер көрмесі аясында өткен этнографиялық концертке қатысты. Домбырамен қазақтың халық әндерін орындап, екінші орын мен күміс медаль алды.</p>
-        <p class="lead ru">В 1925 году по приглашению наркома просвещения А. Луначарского Амре поехал в Париж. Он участвовал в этнографическом концерте в рамках Международной выставки декоративных искусств. Он исполнил под домбру казахские народные песни и получил второе место и серебряную медаль.</p>
-        <ul class="dots">
-          <li><span class="kz">Әміре — шетелде концерт берген тұңғыш қазақ әншісі.</span><span class="ru">Амре — первый казахский певец, выступивший с концертом за границей.</span></li>
-          <li><span class="kz">Француз газеттері оның дауысын ерекше деп жазды.</span><span class="ru">Французские газеты назвали его голос уникальным.</span></li>
-        </ul>
-      </div>
-      <figure class="photo">
-        <img src="amre-paris.jpg" alt="Әміре Қашаубаев Парижде" onerror="this.parentElement.classList.add('noimg')">
-        <div class="ph">
-          <svg><use href="#i-eiffel"/></svg>
-          <svg style="width:30%;color:var(--gold)"><use href="#i-medal"/></svg>
-        </div>
-        <figcaption><span class="kz">Париж, 1925</span><span class="ru">Париж, 1925</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- 6 -->
-  <section class="slide">
-    <span class="num">6 / 9</span>
-    <div class="inner split">
-      <div>
-        <span class="kicker"><span class="kz">Шетелде танылуы</span><span class="ru">Признание за рубежом</span></span>
-        <h2><span class="kz">Франкфурт және алғашқы жазбалар</span><span class="ru">Франкфурт и первые записи</span></h2>
-        <p class="lead kz">1927 жылы Әміре Мәскеу консерваториясында ән салды, ал шілдеде Германиядағы Франкфурт-на-Майн қаласында өткен халықаралық музыка көрмесінде өнер көрсетті.</p>
-        <p class="lead ru">В 1927 году Амре пел в Московской консерватории, а в июле выступил на международной музыкальной выставке во Франкфурте-на-Майне в Германии.</p>
-        <p class="note kz">1925 жылы оның орындауындағы әндер фонографқа жазылды. Жазбалар ұзақ уақыт жоғалып кетті, тек 1974 жылы Мәскеу мұрағатынан табылды. 1975 жылы «Мелодия» фирмасы оларды жеке пластинка етіп шығарды.</p>
-        <p class="note ru">В 1925 году песни в его исполнении записали на фонограф. Записи долго считались утерянными и были найдены в московском архиве только в 1974 году. В 1975 году фирма «Мелодия» выпустила их отдельной пластинкой.</p>
-      </div>
-      <div class="disc">
-        <svg class="big c-navy"><use href="#i-record"/></svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7 -->
-  <section class="slide">
-    <span class="num">7 / 9</span>
-    <div class="inner">
-      <span class="kicker"><span class="kz">Шығармашылығы</span><span class="ru">Творчество</span></span>
-      <h2><span class="kz">Әйгілі әндері</span><span class="ru">Известные песни</span></h2>
-      <p class="lead kz">Әміре халық әндерін және қазақтың ақын-композиторларының әндерін домбыраның сүйемелдеуімен орындады. Замандастары оның дауысын күшті, әуезді, тынысы кең деп сипаттаған. Парижде және 1925 жылғы жазбаларда орындаған әндері:</p>
-      <p class="lead ru">Амре исполнял народные песни и песни казахских акынов-композиторов, аккомпанируя себе на домбре. Современники описывали его голос как сильный и мелодичный, с широким дыханием. Песни, которые он пел в Париже и которые вошли в записи 1925 года:</p>
-      <div class="songs">
-        <span class="song"><svg><use href="#i-note"/></svg>«Ағаш аяқ»</span>
-        <span class="song"><svg><use href="#i-note"/></svg>«Үш дос»</span>
-        <span class="song"><svg><use href="#i-note"/></svg>«Қанапия»</span>
-        <span class="song"><svg><use href="#i-note"/></svg>«Жалғыз арша»</span>
-        <span class="song"><svg><use href="#i-note"/></svg>«Қос балапан»</span>
-        <span class="song"><svg><use href="#i-note"/></svg>«Балқадиша»</span>
-        <span class="song"><svg><use href="#i-note"/></svg>«Дударай»</span>
-        <span class="song"><svg><use href="#i-note"/></svg>«Бес қарагер»</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8 -->
-  <section class="slide">
-    <span class="num">8 / 9</span>
-    <div class="inner split">
-      <div>
-        <span class="kicker"><span class="kz">Мұрасы</span><span class="ru">Наследие</span></span>
-        <h2><span class="kz">Ұмытылмас есім</span><span class="ru">Незабытое имя</span></h2>
-        <p class="lead kz">Парижден оралғаннан кейін Әміре жиі тергеуге шақырылып, көп қиындық көрді. Ол 1934 жылы өмірден өтті. Бірақ оның есімі ұмытылған жоқ:</p>
-        <p class="lead ru">После возвращения из Парижа Амре часто вызывали на допросы, ему пришлось пережить много трудностей. Он ушёл из жизни в 1934 году. Но его имя не забыто:</p>
-        <ul class="dots">
-          <li><span class="kz">Семей қаласында әншіге ескерткіш орнатылған.</span><span class="ru">В городе Семей певцу установлен памятник.</span></li>
-          <li><span class="kz">2018 жылы «Қазақфильм» оның Париждегі жеңісі туралы «Әміре» көркем фильмін түсірді.</span><span class="ru">В 2018 году «Казахфильм» снял художественный фильм «Амре» о его триумфе в Париже.</span></li>
-          <li><span class="kz">2023 жылы әншінің туғанына 135 жыл толуы атап өтілді.</span><span class="ru">В 2023 году отметили 135-летие со дня рождения певца.</span></li>
-          <li><span class="kz">1925 жылғы жазбалары бүгінге дейін сақталған.</span><span class="ru">Его записи 1925 года сохранились до наших дней.</span></li>
-        </ul>
-      </div>
-      <div class="disc">
-        <svg class="big c-gold"><use href="#i-medal"/></svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9 -->
-  <section class="slide">
-    <span class="num">9 / 9</span>
-    <div class="inner split">
-      <div>
-        <span class="kicker"><span class="kz">Қорытынды</span><span class="ru">Вывод</span></span>
-        <h2><span class="kz">Әміре шығармашылығының қазақ мәдениеті үшін маңызы</span><span class="ru">Значение творчества Амре для казахской культуры</span></h2>
-        <p class="lead kz">Әміре Қашаубаев — қазақ әнін әлемге алғаш таныстырған әнші. Ол шағын ауылдан шығып, Париж сахнасына дейін жетті. Оның өнері арқылы Еуропа қазақ халқы мен домбыраны білді. Әміре — ұлттық театрдың негізін қалаушылардың бірі. Оның өмірі бізге өз мәдениетімізді сүюге және мақтан тұтуға үйретеді.</p>
-        <p class="lead ru">Амре Кашаубаев — певец, который первым познакомил мир с казахской песней. Из маленького аула он дошёл до парижской сцены. Благодаря его искусству Европа узнала о казахском народе и домбре. Амре — один из основателей национального театра. Его жизнь учит нас любить свою культуру и гордиться ею.</p>
-        <p class="thanks"><span class="kz">Назарларыңызға рахмет!</span><span class="ru">Спасибо за внимание!</span></p>
-        <p class="sources"><span class="kz">Дереккөздер:</span><span class="ru">Источники:</span>
-          <a href="https://qazaqculture.com/heritage/The-Gold-Fund/Amre-Kashaubaev" target="_blank" rel="noopener">qazaqculture.com</a>,
-          <a href="https://www.inform.kz/ru/kashaubaev-amre_a2222584" target="_blank" rel="noopener">inform.kz</a>,
-          <a href="https://astanatimes.com/2023/12/kazakhstan-marks-135-years-of-amre-kahsubayev-folk-singer-who-awed-paris/" target="_blank" rel="noopener">astanatimes.com</a>,
-          <a href="https://kazpravda.kz/n/golos-pokorivshiy-parizh-4q" target="_blank" rel="noopener">kazpravda.kz</a>
-        </p>
-      </div>
-      <div class="disc">
-        <svg class="big c-navy"><use href="#i-dombra"/></svg>
-        <svg class="mini m1 c-navy"><use href="#i-eiffel"/></svg>
-        <svg class="mini m2 c-gold"><use href="#i-note"/></svg>
-      </div>
-    </div>
-  </section>
-</div>
 </main>
 
 <footer>Made by <strong>Imran Usmanov</strong></footer>
@@ -658,10 +361,8 @@
 <script>
 (function(){
   var body = document.body;
-  var btn = document.getElementById('langBtn');
   var code = document.getElementById('langCode');
   var text = document.getElementById('langText');
-
   function setLang(lang){
     body.classList.toggle('lang-ru', lang === 'ru');
     body.classList.toggle('lang-kz', lang !== 'ru');
@@ -670,34 +371,17 @@
     else { code.textContent = 'РУС'; text.textContent = 'Перевести на русский'; }
     try { localStorage.setItem('qa2-lang', lang); } catch(e) {}
   }
-  btn.addEventListener('click', function(){
+  document.getElementById('langBtn').addEventListener('click', function(){
     setLang(body.classList.contains('lang-ru') ? 'kz' : 'ru');
   });
   var saved = null;
   try { saved = localStorage.getItem('qa2-lang'); } catch(e) {}
   setLang(saved === 'ru' ? 'ru' : 'kz');
 
-  // tabs
-  var tabs = document.querySelectorAll('.tab');
-  function showDeck(id){
-    if (!document.getElementById(id)) id = 'mereke';
-    document.querySelectorAll('.deck').forEach(function(d){ d.hidden = (d.id !== id); });
-    tabs.forEach(function(t){ t.setAttribute('aria-selected', t.dataset.deck === id ? 'true' : 'false'); });
-  }
-  tabs.forEach(function(t){
-    t.addEventListener('click', function(){
-      showDeck(t.dataset.deck);
-      history.replaceState(null, '', '#' + t.dataset.deck);
-      window.scrollTo({top:0});
-    });
-  });
-  showDeck((location.hash || '#mereke').slice(1));
-
   // arrow keys move between slides
   document.addEventListener('keydown', function(e){
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-    var deck = document.querySelector('.deck:not([hidden])');
-    var slides = Array.prototype.slice.call(deck.querySelectorAll('.slide'));
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
     var y = window.scrollY + 70, idx = 0;
     slides.forEach(function(s, i){ if (s.offsetTop <= y) idx = i; });
     idx = e.key === 'ArrowRight' ? Math.min(idx + 1, slides.length - 1) : Math.max(idx - 1, 0);
